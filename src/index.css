@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* You can keep your custom body styles below this */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F8F9FB;
+}
