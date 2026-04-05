@@ -1,16 +1,23 @@
-# React + Vite
+# Advanced Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, responsive finance dashboard built with **React**, **Vite**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- **Overall Financial Summary:** Real-time calculation of Balance, Income, and Expenses.
+- **Data Visualizations:** Time-based balance trends and categorical spending breakdowns using **Recharts**.
+- **Interactive Transactions:** Search and filter functionality for financial records.
+- **RBAC (Role-Based Access Control):** - **Admin:** Full access to add/edit transactions.
+  - **Viewer:** Read-only access with restricted UI elements.
+- **Responsive Design:** Fully optimized for mobile, tablet, and desktop views.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend:** React 18 (Vite)
+- **Styling:** Tailwind CSS (v4)
+- **Icons:** Lucide-React
+- **Charts:** Recharts
+- **State Management:** React Context API
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🏃 How to Run Locally
+1. Clone the repo: `git clone https://github.com/AmarVerma99/finance-ui.git`
+2. Install dependencies: `npm install`
+3. Start dev server: `npm run dev`
